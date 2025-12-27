@@ -1,0 +1,9 @@
+name: chromium_old
+channels:
+  - conda-forge
+dependencies:
+  - python=3.11
+  - chromium=109
+  - chromium-driver=109
+  - selenium
+  - pytest
